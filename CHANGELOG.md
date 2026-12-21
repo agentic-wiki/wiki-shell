@@ -21,6 +21,7 @@ All notable changes to WikiShell are documented here. This project follows [sema
 - **A page no longer scrolls past its end** into an empty screen: only the view scrolls.
 - **A second click on a block's handle closes its menu**, and so does a click anywhere else.
 - **Undo keeps working after a change made outside**: it steps back through your own typing and keeps the agent's edit.
+- **A link in the editor shows a pointer**, as a click on it opens it; inside a block edited as Markdown it keeps the text cursor.
 
 ### Changed
 

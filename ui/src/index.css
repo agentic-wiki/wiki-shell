@@ -319,6 +319,9 @@ body {
    image chip) keeps the reader's white-space, focused or not. */
 .ProseMirror [contenteditable="false"] { white-space: normal; }
 .ProseMirror-hideselection *::selection { background: transparent; }
+/* A click on a link follows it (`follow` in src/edit/Editor.tsx), so a link
+   shows a pointer; in a block edited as Markdown, a click places the caret. */
+.ProseMirror a[href]:not([data-source-text] a) { cursor: pointer; }
 /* ProseMirror puts an empty image beside an inline node so the caret can
    reach it. Tailwind's base makes images blocks; as a block it is 0px tall,
    which is right but before the <br> that ends a line after an inline node,
